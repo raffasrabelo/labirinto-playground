@@ -87,6 +87,7 @@ roda os testes, gera o build web e publica no GitHub Pages. Se um teste falhar, 
 | [09 · Roteiro de aula: Q-Learning](docs/09-roteiro-aula-qlearning.md) | Experimentos verificados para uso em sala e o que registrar para o TCC |
 | [10 · Discussão dos resultados](docs/10-discussao-resultados.md) | Texto da seção 4.1 do TCC, referências ABNT e verificação de cada uma |
 | [11 · Manual de uso](docs/11-manual-de-uso.md) | Como usar todos os parâmetros, por algoritmo (Apêndice A do TCC) |
+| [12 · Revisão para a pré-banca](docs/12-revisao-pre-banca.md) | Pontos a corrigir no texto do TCC: estrutura, índices, coerência, citações e gramática |
 | [Sprints](docs/sprints/) | Planejamento, review, feedback e retrospectiva de cada sprint |
 | [Prompts](docs/prompts/) | Registro e catálogo de prompts de IA |
 
