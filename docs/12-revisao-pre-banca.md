@@ -18,25 +18,29 @@ corrigir**. Os trechos citados vêm do próprio texto.
 | 1.1 | 🔴 | Pré-textuais | **Folha de aprovação ausente.** Depois da folha de rosto vem direto "AGRADECIMENTOS". | Inserir a folha de aprovação (autores, título, natureza, data e nomes da banca com linhas de assinatura) logo após a folha de rosto. |
 | 1.2 | 🔴 | Resumo e Abstract | Estão vazios, assim como as palavras-chave. | Escrever **por último**, depois da conclusão: de 150 a 500 palavras, em parágrafo único, com objetivo, método, resultados e conclusão, mais 3 a 5 palavras-chave. Abstract e keywords são a tradução. |
 | 1.3 | 🔴 | 5 CONCLUSÃO | Vazia. | Responder à questão de pesquisa da Introdução, retomar cada objetivo específico e dizer se foi atingido, e repetir a limitação (sem avaliação com estudantes) e o trabalho futuro da seção 4.1. |
-| 1.4 | 🔴 | Entre a Conclusão e as Referências | Há um **título de nível 1 vazio** depois de uma quebra de página. Ele vai aparecer como linha em branco, numerada, no Sumário. | Apagar o parágrafo vazio com estilo de título. |
+| 1.4 | ✅ P15 | Entre a Conclusão e as Referências | Há um **título de nível 1 vazio** depois de uma quebra de página. Ele vai aparecer como linha em branco, numerada, no Sumário. | Apagar o parágrafo vazio com estilo de título. |
 | 1.5 | 🟡 | Agradecimentos | Vazio (elemento opcional). | Escrever ou remover a página. |
 | 1.6 | 🟡 | Capítulo 3 | Tem uma única subseção (3.1). O parágrafo sobre os módulos e a Figura 1, no fim da 3.1, já não é metodologia. | Criar a **3.2 Arquitetura da plataforma**, começando no parágrafo "A plataforma resultante desse processo...". |
 | 1.7 | 🟡 | Capítulo 2 | O texto promete um levantamento sobre "os conceitos matemáticos por trás da inteligência artificial" (3.1, 6º parágrafo), mas o Referencial não tem nenhuma seção sobre os algoritmos. Backtracking, Dijkstra e Q-Learning só são descritos na 3.1, sem citação. | Criar a **2.4 Algoritmos de busca e aprendizado por reforço**, com autores clássicos de cada algoritmo, ou retirar a promessa da 3.1. |
 | 1.8 | 🟡 | Capítulo 2 × 4.1 | Os autores de visualização e de ferramentas correlatas aparecem pela primeira vez na Discussão: Wiley, Naps, Halim, Lourenço, Smilkov e Jueng. | Apresentá-los no Referencial (por exemplo, numa 2.5 Visualização de algoritmos e trabalhos correlatos) e deixar para a 4.1 só a comparação. |
-| 1.9 | ⚪ | Títulos das seções | "1.1 OBJETIVOS" está em maiúsculas, mas "2.1 A Evasão...", "3.1 Metodologia Adotada" e "4.1 Discussão" não. Além disso, 2.1, 2.2, 2.3, 3.1 e 4.1 estão sem estilo de título, como parágrafos normais em negrito. | Padronizar as seções secundárias com o mesmo estilo de título que a 1.1 usa, com a mesma caixa (alta ou só as iniciais). Isso também é necessário para o Sumário automático (item 2.1). |
+| 1.9 | ⚪ (estilos ✅ P15) | Títulos das seções | "1.1 OBJETIVOS" está em maiúsculas, mas "2.1 A Evasão...", "3.1 Metodologia Adotada" e "4.1 Discussão" não. Além disso, 2.1, 2.2, 2.3, 3.1 e 4.1 estão sem estilo de título, como parágrafos normais em negrito. | Padronizar as seções secundárias com o mesmo estilo de título que a 1.1 usa, com a mesma caixa (alta ou só as iniciais). Isso também é necessário para o Sumário automático (item 2.1). |
 | 1.10 | ⚪ | Título do trabalho | Termina em "... E IA". | Usar "INTELIGÊNCIA ARTIFICIAL" por extenso; sigla em título costuma ser apontada. |
 
 ## 2. Índices
 
 | # | Prioridade | Onde | Problema | Como corrigir |
 |---|---|---|---|---|
-| 2.1 | 🔴 | SUMÁRIO | **Está vazio**: tem só o título e linhas em branco. | Depois de aplicar estilo de título a todas as seções (item 1.9), inserir o sumário automático no Word (*Referências → Sumário → Sumário personalizado*, níveis 1 a 3). Ele deve listar de 1 INTRODUÇÃO até o APÊNDICE A, incluindo REFERÊNCIAS. Elementos pré-textuais não entram. |
-| 2.2 | 🔴 | LISTA DE FIGURAS | As 15 entradas terminam em "XX", sem número de página. Os títulos conferem com as legendas: nenhuma diferença. | Preencher as páginas no editor. A página é a da legenda da figura. |
+| 2.1 | ✅ P15 | SUMÁRIO | **Está vazio**: tem só o título e linhas em branco. | Depois de aplicar estilo de título a todas as seções (item 1.9), inserir o sumário automático no Word (*Referências → Sumário → Sumário personalizado*, níveis 1 a 3). Ele deve listar de 1 INTRODUÇÃO até o APÊNDICE A, incluindo REFERÊNCIAS. Elementos pré-textuais não entram. |
+| 2.2 | ✅ P15 | LISTA DE FIGURAS | As 15 entradas terminam em "XX", sem número de página. Os títulos conferem com as legendas: nenhuma diferença. | Preencher as páginas no editor. A página é a da legenda da figura. |
 | 2.3 | ⚪ | Lista de Figuras | Lista feita à mão: qualquer mudança de página exige refazer. | Opcional: transformar as legendas em legendas do Word (*Inserir legenda*) e gerar *Inserir índice de ilustrações*. |
 | 2.4 | ⚪ | Listas opcionais | O texto usa várias siglas: IA, IDE, SDL, JSON, HTML, CSS, IFSULDEMINAS. | Opcional: criar uma Lista de abreviaturas e siglas, entre a Lista de Figuras e o Sumário. |
 
-> As páginas não puderam ser calculadas aqui: o Word não está instalado e a paginação depende
-> do editor. Faça os itens 2.1 e 2.2 **por último**, depois de todas as outras correções.
+> **Atualização (P15):** os itens 1.4, 2.1 e 2.2 foram feitos em
+> `TCC_Arielce_Rafael_sumario.docx`, e a 1.9 em parte: os estilos de título foram aplicados,
+> mas a padronização das maiúsculas continua com a equipe. As páginas foram medidas na
+> paginação do Google Docs. Qualquer mudança de página depois disso (folha de aprovação,
+> Resumo, Conclusão) exige refazer os números. Veja
+> [P15](prompts/P15-sumario-e-lista-de-figuras.md).
 
 ## 3. Contradições e coerência
 

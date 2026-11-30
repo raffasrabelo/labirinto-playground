@@ -46,6 +46,7 @@ Todo prompt segue seis blocos. Assim ele fica reproduzível e fácil de citar:
 | [P12](P12-figuras-atuais-e-manual.md) | 27/11/2026 | S4 | T-10, T-11 | Figuras só da versão atual e manual de uso (Apêndice A) | Rafael |
 | [P13](P13-diagrama-de-modulos.md) | 27/11/2026 | S4 | T-12 | Diagrama de módulos no lugar da Figura 1 (comentário do orientador) | Rafael |
 | [P14](P14-revisao-e-pre-banca.md) | 30/11/2026 | S4 | T-13, T-14 | Revisão do texto e apresentação da pré-banca | Rafael |
+| [P15](P15-sumario-e-lista-de-figuras.md) | 30/11/2026 | S4 | T-13, T-15 | Sumário completo e Lista de Figuras com páginas | Rafael |
 
 ## Sugestão de texto para o TCC (Metodologia)
 

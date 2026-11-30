@@ -72,6 +72,7 @@ Status: ✅ pronto · 🔄 em andamento · ⏳ a fazer · ✂️ cortado.
 | T-12 | Trocar a Figura 1 do TCC (ciclo do Scrum) pelo diagrama de módulos da aplicação (comentário do orientador) | S4 | ✅ [modulos-da-aplicacao.svg](img/modulos-da-aplicacao.svg) (P13) |
 | T-13 | Revisar o texto do TCC (contradições, gramática, estrutura, índices) | S4 | 🔄 lista de correções em [12-revisao-pre-banca.md](12-revisao-pre-banca.md) (P14); correções com a equipe |
 | T-14 | Apresentação preliminar para a pré-banca | S4 | ✅ 23 slides (P14) |
+| T-15 | Sumário completo e Lista de Figuras com páginas | S4 | ✅ P15; refazer as páginas se a paginação mudar |
 | T-03 | Redesenhar só as células alteradas (se o FPS web for baixo) | S1 | ⏳ |
 
 ## Defeitos
