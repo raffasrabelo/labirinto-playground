@@ -16,8 +16,8 @@ corrigir**. Os trechos citados vêm do próprio texto.
 | # | Prioridade | Onde | Problema | Como corrigir |
 |---|---|---|---|---|
 | 1.1 | 🔴 | Pré-textuais | **Folha de aprovação ausente.** Depois da folha de rosto vem direto "AGRADECIMENTOS". | Inserir a folha de aprovação (autores, título, natureza, data e nomes da banca com linhas de assinatura) logo após a folha de rosto. |
-| 1.2 | 🔴 | Resumo e Abstract | Estão vazios, assim como as palavras-chave. | Escrever **por último**, depois da conclusão: de 150 a 500 palavras, em parágrafo único, com objetivo, método, resultados e conclusão, mais 3 a 5 palavras-chave. Abstract e keywords são a tradução. |
-| 1.3 | 🔴 | 5 CONCLUSÃO | Vazia. | Responder à questão de pesquisa da Introdução, retomar cada objetivo específico e dizer se foi atingido, e repetir a limitação (sem avaliação com estudantes) e o trabalho futuro da seção 4.1. |
+| 1.2 | ✅ P16 | Resumo e Abstract | Estão vazios, assim como as palavras-chave. | Escrever **por último**, depois da conclusão: de 150 a 500 palavras, em parágrafo único, com objetivo, método, resultados e conclusão, mais 3 a 5 palavras-chave. Abstract e keywords são a tradução. |
+| 1.3 | ✅ P16 | 5 CONCLUSÃO | Vazia. | Responder à questão de pesquisa da Introdução, retomar cada objetivo específico e dizer se foi atingido, e repetir a limitação (sem avaliação com estudantes) e o trabalho futuro da seção 4.1. |
 | 1.4 | ✅ P15 | Entre a Conclusão e as Referências | Há um **título de nível 1 vazio** depois de uma quebra de página. Ele vai aparecer como linha em branco, numerada, no Sumário. | Apagar o parágrafo vazio com estilo de título. |
 | 1.5 | 🟡 | Agradecimentos | Vazio (elemento opcional). | Escrever ou remover a página. |
 | 1.6 | 🟡 | Capítulo 3 | Tem uma única subseção (3.1). O parágrafo sobre os módulos e a Figura 1, no fim da 3.1, já não é metodologia. | Criar a **3.2 Arquitetura da plataforma**, começando no parágrafo "A plataforma resultante desse processo...". |
@@ -41,6 +41,10 @@ corrigir**. Os trechos citados vêm do próprio texto.
 > paginação do Google Docs. Qualquer mudança de página depois disso (folha de aprovação,
 > Resumo, Conclusão) exige refazer os números. Veja
 > [P15](prompts/P15-sumario-e-lista-de-figuras.md).
+>
+> **Atualização (P16):** Conclusão, Resumo e Abstract escritos em
+> `TCC_Arielce_Rafael_conclusao.docx` (itens 1.2 e 1.3), com Sumário e Lista de Figuras
+> remedidos. Veja [P16](prompts/P16-conclusao-resumo-abstract.md).
 
 ## 3. Contradições e coerência
 
