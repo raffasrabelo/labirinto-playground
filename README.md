@@ -13,7 +13,7 @@ Autores: Arielce José Pereira Junior e Rafael da Silva Rabelo · Orientador: Pr
 ### ▶ [Abrir no navegador](https://raffasrabelo.github.io/labirinto-playground/)
 `https://raffasrabelo.github.io/labirinto-playground/` (leva alguns segundos para carregar; recomendado em computador)
 
-## Como funciona
+## Como funciona 
 
 | Parte | Tecnologia | Pasta |
 |---|---|---|
