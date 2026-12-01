@@ -48,6 +48,7 @@ Todo prompt segue seis blocos. Assim ele fica reproduzível e fácil de citar:
 | [P14](P14-revisao-e-pre-banca.md) | 30/11/2026 | S4 | T-13, T-14 | Revisão do texto e apresentação da pré-banca | Rafael |
 | [P15](P15-sumario-e-lista-de-figuras.md) | 30/11/2026 | S4 | T-13, T-15 | Sumário completo e Lista de Figuras com páginas | Rafael |
 | [P16](P16-conclusao-resumo-abstract.md) | 30/11/2026 | S4 | T-13, T-16 | Conclusão, Resumo e Abstract | Rafael |
+| [P17](P17-revisao-final-formatacao.md) | 30/11/2026 | S4 | T-13, T-14, T-17 | Revisão final de formatação, conferência de Lima Junior et al. (2015) e ajuste da apresentação | Rafael |
 
 ## Sugestão de texto para o TCC (Metodologia)
 

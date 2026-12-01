@@ -74,6 +74,7 @@ Status: ✅ pronto · 🔄 em andamento · ⏳ a fazer · ✂️ cortado.
 | T-14 | Apresentação preliminar para a pré-banca | S4 | ✅ 23 slides (P14) |
 | T-15 | Sumário completo e Lista de Figuras com páginas | S4 | ✅ P15; remedido no P16 |
 | T-16 | Conclusão, Resumo e Abstract | S4 | ✅ P16; revisão da equipe e do orientador |
+| T-17 | Revisão final de formatação (ABNT) e da apresentação | S4 | ✅ P17; `TCC_Arielce_Rafael_final.docx` |
 | T-03 | Redesenhar só as células alteradas (se o FPS web for baixo) | S1 | ⏳ |
 
 ## Defeitos
