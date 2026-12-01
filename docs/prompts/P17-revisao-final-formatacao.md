@@ -23,6 +23,15 @@ de onde você tirou os 54% de reprovação na disciplina introdutória de sistem
 segundo vieira, que cita na apresentação?
 ```
 
+Depois da primeira entrega (com o PDF do artigo de Goulart anexado):
+
+```text
+Sobre seção 2.3: não entendi qual o problema de estar dizendo que é feita em pygame. Não fizemos?
+3.1 : o que você sugere que façamos?
+Sobre goulart: Referencia do goulart no pdf. Veja se é válido mantermos
+Pode retirar a afirmação sobre a evasão maior no noturno
+```
+
 ## Ponto de partida
 
 - **PDF enviado:** `TCC_Arielce_Rafael_final_a_revisar.pdf`, com 39 páginas, exportado do Google Doc
@@ -132,15 +141,41 @@ porque a folha de aprovação compensou a capa ter deixado de contar.
 
 As duas cópias temporárias do Drive estão na lixeira.
 
+## Segunda rodada: ajustes pedidos pela equipe
+
+- **Goulart et al. (2019):** o PDF enviado é o artigo "Avaliação Sistemática de Eficácia na
+  Aprendizagem de Algoritmos com o uso do TuPy Online", publicado nos anais do 27º Workshop sobre
+  Educação em Computação (WEI 2019, Belém), p. 218-232, DOI 10.5753/wei.2019.6631.
+  - **A citação é válida.** O TuPy visualiza a execução de algoritmos e as estruturas de dados.
+    Com grupos de controle, o artigo mediu ganho de aprendizagem com significância estatística em
+    três das quatro disciplinas avaliadas; em AED1 não houve melhora significativa.
+  - **Referência:** incluída nas Referências.
+- **Noturno:** a frase sobre evasão maior nos cursos noturnos foi retirada da 2.1.
+- **Recursão (3.1):** a frase atribuía a Lima Junior, Vieira e Vieira (2015) uma dificuldade com
+  recursão que o artigo não menciona. Ela foi reescrita para citar só o que o artigo diz:
+
+  > Por depender diretamente do conceito de recursão e pilha de chamadas, esse algoritmo foi
+  > escolhido por exigir um alto nível de abstração, capacidade apontada por Lima Junior, Vieira e
+  > Vieira (2015) como a segunda maior dificuldade relatada pelos alunos de algoritmos (28%),
+  > atrás apenas do raciocínio lógico.
+
+- **Três autores:** pela NBR 10520:2023, *et al.* só vale a partir de quatro autores. Passaram a
+  citar os três sobrenomes: Lima Junior, Vieira e Vieira (2015); Stephan, Oliveira e Renhe (2020);
+  Goulart, Oliveira e Pinto (2019). A mudança foi feita no texto e nos slides 3, 4 e 7.
+- **Pygame (objetivo 2 e 2.3):** explicado à equipe e **não alterado**, porque depende da decisão
+  de vocês. O Pygame foi usado, mas só para desenhar o labirinto. O texto diz que ele faz também a
+  interface gráfica e a "mecânica de geração e resolução", o que contradiz os Resultados e a
+  Figura 1. A geração e os algoritmos são Python puro, e os controles são HTML, CSS e JavaScript.
+- **Páginas remedidas:** 2.2 e 2.3 subiram para as páginas 11 e 12. As demais não mudaram.
+
 ## Atenção, para a equipe
 
 - **Folha de aprovação:** preencher os dois membros da banca e a data.
 - **Ainda em aberto na revisão:**
   - **3.1:** o objetivo 2 e a 2.3 ainda dizem que a interface é feita em Pygame. O slide de
     objetivos repete o texto.
-  - **3.2:** a recursão é atribuída a Lima Junior et al., e o artigo não fala disso.
-  - **4.1:** a referência de Goulart et al. (2019) ainda falta, e não há dados para escrevê-la.
-  - **4.5 e 4.6:** afirmações sem fonte e as aspas em "divisor de águas".
+  - **4.5 e 4.6:** afirmações sem fonte ("Pesquisas empíricas revelam...", motivos de quem
+    evadiu) e as aspas em "divisor de águas".
   - **4.8:** PRIM continua sem volume e número.
   - **1.6 a 1.8, 1.10, 3.3 a 3.6 e 3.9:** decisões de conteúdo da equipe.
 - **Espaçamento entre parágrafos:** ficou em zero, com recuo de primeira linha. Se a equipe
