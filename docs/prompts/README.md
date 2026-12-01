@@ -51,6 +51,7 @@ Todo prompt segue seis blocos. Assim ele fica reproduzível e fácil de citar:
 | [P17](P17-revisao-final-formatacao.md) | 30/11/2026 | S4 | T-13, T-14, T-17 | Revisão final de formatação, conferência de Lima Junior et al. (2015) e ajuste da apresentação | Rafael |
 | [P18](P18-roteiro-da-defesa.md) | 30/11/2026 | S4 | T-18 | Roteiro da defesa dividido entre os dois e perguntas prováveis da banca | Rafael |
 | [P19](P19-sem-versoes-da-aplicacao.md) | 30/11/2026 | S4 | T-17, T-18 | Retirada das versões da aplicação do texto, da apresentação e do roteiro | Rafael |
+| [P20](P20-citacoes-e-destaque-nas-referencias.md) | 01/12/2026 | S4 | T-17 | Citações em maiúsculas e minúsculas (NBR 10520:2023) e títulos das referências em negrito | Rafael |
 
 ## Sugestão de texto para o TCC (Metodologia)
 
