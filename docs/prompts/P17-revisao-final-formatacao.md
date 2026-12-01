@@ -162,18 +162,26 @@ As duas cópias temporárias do Drive estão na lixeira.
 - **Três autores:** pela NBR 10520:2023, *et al.* só vale a partir de quatro autores. Passaram a
   citar os três sobrenomes: Lima Junior, Vieira e Vieira (2015); Stephan, Oliveira e Renhe (2020);
   Goulart, Oliveira e Pinto (2019). A mudança foi feita no texto e nos slides 3, 4 e 7.
-- **Pygame (objetivo 2 e 2.3):** explicado à equipe e **não alterado**, porque depende da decisão
-  de vocês. O Pygame foi usado, mas só para desenhar o labirinto. O texto diz que ele faz também a
-  interface gráfica e a "mecânica de geração e resolução", o que contradiz os Resultados e a
-  Figura 1. A geração e os algoritmos são Python puro, e os controles são HTML, CSS e JavaScript.
-- **Páginas remedidas:** 2.2 e 2.3 subiram para as páginas 11 e 12. As demais não mudaram.
+- **Pygame (objetivo 2 e 2.3):** a equipe aprovou a correção ("Sim, ajuste"). O Pygame só
+  desenha o labirinto; a geração e os algoritmos são Python puro, e os controles são em HTML, CSS
+  e JavaScript, como mostram os Resultados e a Figura 1.
+  - **Objetivo 2:** "**Projetar** a interface da plataforma e a mecânica de geração e resolução
+    de labirintos, com o labirinto desenhado pela biblioteca Pygame;".
+  - **2.3, 3º parágrafo:** começa com "Para desenhar o labirinto e a execução dos algoritmos,
+    optou-se pela biblioteca Pygame [...]" e termina com "Os demais elementos da interface, como
+    os controles, os parâmetros e as métricas, foram construídos com as tecnologias nativas do
+    navegador: HTML, CSS e JavaScript."
+  - **2.3, 4º parágrafo:** ganhou a frase "A conversão da aplicação em Python, com o Pygame, para
+    WebAssembly é feita pela ferramenta pygbag."
+  - **Slide 6 (objetivos):** "a interface e a geração e resolução de labirintos, desenhados com
+    Pygame".
+- **Páginas remedidas:** 2.2 e 2.3 subiram para as páginas 11 e 12. As demais não mudaram, e o
+  ajuste do Pygame não alterou nenhuma página.
 
 ## Atenção, para a equipe
 
 - **Folha de aprovação:** preencher os dois membros da banca e a data.
 - **Ainda em aberto na revisão:**
-  - **3.1:** o objetivo 2 e a 2.3 ainda dizem que a interface é feita em Pygame. O slide de
-    objetivos repete o texto.
   - **4.5 e 4.6:** afirmações sem fonte ("Pesquisas empíricas revelam...", motivos de quem
     evadiu) e as aspas em "divisor de águas".
   - **4.8:** PRIM continua sem volume e número.
