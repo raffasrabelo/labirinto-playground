@@ -75,7 +75,7 @@ Status: ✅ pronto · 🔄 em andamento · ⏳ a fazer · ✂️ cortado.
 | T-15 | Sumário completo e Lista de Figuras com páginas | S4 | ✅ P15; remedido no P16 |
 | T-16 | Conclusão, Resumo e Abstract | S4 | ✅ P16; revisão da equipe e do orientador |
 | T-17 | Revisão final de formatação (ABNT) e da apresentação | S4 | ✅ P17; `TCC_Arielce_Rafael_final.docx` |
-| T-18 | Roteiro da defesa (20 min, dividido entre os autores) e perguntas da banca | S4 | ✅ P18 |
+| T-18 | Roteiro da defesa (20 min, dividido entre os autores) e perguntas da banca | S4 | ✅ P18; 23 slides após o P19 |
 | T-03 | Redesenhar só as células alteradas (se o FPS web for baixo) | S1 | ⏳ |
 
 ## Defeitos
