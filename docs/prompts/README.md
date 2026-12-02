@@ -53,6 +53,7 @@ Todo prompt segue seis blocos. Assim ele fica reproduzível e fácil de citar:
 | [P19](P19-sem-versoes-da-aplicacao.md) | 30/11/2026 | S4 | T-17, T-18 | Retirada das versões da aplicação do texto, da apresentação e do roteiro | Rafael |
 | [P20](P20-citacoes-e-destaque-nas-referencias.md) | 01/12/2026 | S4 | T-17 | Citações em maiúsculas e minúsculas (NBR 10520:2023) e títulos das referências em negrito | Rafael |
 | [P21](P21-marca-ifsuldeminas-no-site.md) | 02/12/2026 | S4 | T-19 | Marca do IFSULDEMINAS no cabeçalho e no rodapé do site, com autores e orientador | Rafael |
+| [P22](P22-apresentacao-no-modelo-do-orientador.md) | 02/12/2026 | S4 | T-18, T-20 | Apresentação refeita no modelo do orientador e roteiro da defesa renumerado | Rafael |
 
 ## Sugestão de texto para o TCC (Metodologia)
 

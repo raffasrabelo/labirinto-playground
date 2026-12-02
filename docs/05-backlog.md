@@ -77,6 +77,7 @@ Status: ✅ pronto · 🔄 em andamento · ⏳ a fazer · ✂️ cortado.
 | T-17 | Revisão final de formatação (ABNT) e da apresentação | S4 | ✅ P17; `TCC_Arielce_Rafael_final.docx` |
 | T-18 | Roteiro da defesa (20 min, dividido entre os autores) e perguntas da banca | S4 | ✅ P18; 23 slides após o P19 |
 | T-19 | Marca do IFSULDEMINAS (Campus Machado) no cabeçalho e no rodapé do site, com autores e orientador | S4 | ✅ P21 |
+| T-20 | Apresentação refeita no modelo enviado pelo orientador (Canva) | S4 | ✅ P22; 26 slides |
 | T-03 | Redesenhar só as células alteradas (se o FPS web for baixo) | S1 | ⏳ |
 
 ## Defeitos
