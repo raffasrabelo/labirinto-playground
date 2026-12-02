@@ -6,9 +6,13 @@ Uso (na raiz do projeto):
 
 Por que um script? O pygbag aceita um único arquivo de template (.tmpl). Mantemos
 o HTML, o CSS e o JavaScript em arquivos separados em web/src/ (mais fáceis de
-editar) e este script os junta antes de cada build.
+editar) e este script os junta antes de cada build. As imagens de web/src/img/
+(como a marca do IFSULDEMINAS) entram embutidas no HTML.
 """
 import argparse
+import base64
+import mimetypes
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -35,6 +39,16 @@ def assemble() -> Path:
         if marker not in html:
             sys.exit(f"erro: marcador {marker} ausente em template.html")
 
+    # Imagens de web/src/img/ vão embutidas (data URI): o pygbag publica só o
+    # template e o pacote do app, então um arquivo solto não chegaria ao site.
+    def embed(match: re.Match) -> str:
+        path = SRC / "img" / match.group(1)
+        if not path.is_file():
+            sys.exit(f"erro: imagem {path.relative_to(ROOT)} não encontrada")
+        mime = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+        return f'src="data:{mime};base64,{base64.b64encode(path.read_bytes()).decode()}"'
+
+    html = re.sub(r'src="img/([^"]+)"', embed, html)
     html = html.replace("<!-- @STYLE -->", f"<style>\n{css}\n</style>")
     html = html.replace("<!-- @SCRIPT -->", f"<script>\n{js}\n</script>")
     OUT.parent.mkdir(parents=True, exist_ok=True)

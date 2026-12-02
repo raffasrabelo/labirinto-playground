@@ -66,6 +66,15 @@ svg { display: block; }
     background: var(--surface);
     border-bottom: 1px solid var(--border);
 }
+/* Marca do IF ao lado da marca do projeto. Pelo Manual da Marca IF (2015):
+   o símbolo nunca fica com menos de 30 px de altura (p. 13), a área livre em
+   volta é de 1 módulo x (p. 12) e, ao lado de outra marca, a distância mínima é
+   de 3 módulos x (p. 18). Na arte horizontal, x ≈ 20,5% da altura: com 40 px,
+   x ≈ 8 px e 3x ≈ 25 px. A imagem é a oficial, sem alterar cores nem proporções. */
+.brand-group { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.if-logo { display: block; flex: none; line-height: 0; }
+.if-logo img { display: block; height: 40px; width: auto; }
+.topbar .if-logo { padding-right: 14px; border-right: 1px solid var(--border); }  /* 28 px até a marca do projeto */
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-mark { width: 36px; height: 36px; flex: none; }
 .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: -.01em; }
@@ -523,11 +532,20 @@ kbd {
 }
 
 .footer {
-    padding: 16px 24px 24px;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px 32px;                /* 32 px ≥ 3 módulos x da marca IF */
+    flex-wrap: wrap;
+    padding: 16px 24px 20px;
+    background: var(--surface);    /* fundo branco, como pede o manual (p. 19) */
+    border-top: 1px solid var(--border);
     font-size: 12px;
     color: var(--muted);
 }
+.footer .if-logo img { height: 44px; }
+.footer-text { display: flex; flex-direction: column; gap: 2px; }
+.footer-text strong { font-weight: 600; color: var(--text-2); white-space: nowrap; }
 .footer a { color: var(--accent); text-decoration: none; }
 .footer a:hover { text-decoration: underline; }
 
@@ -569,7 +587,7 @@ kbd {
     .appbar .topbar, .appbar .controlbar { padding: 0; border: 0; background: none; }
     .appbar .controlbar { flex: 1; justify-content: flex-end; gap: 12px 32px; }
     .appbar .ghost-link { display: none; }          /* o link vai para o rodapé */
-    .brand p { font-size: 12px; }
+    .brand p { font-size: 12px; max-width: 230px; }   /* quebra em 2 linhas: abre espaço para a marca IF */
 
     .layout {
         min-height: 0;
@@ -596,12 +614,18 @@ kbd {
     .stage { position: static; min-height: 0; justify-content: center; }
     .metric { padding: 10px 12px; }
 }
+/* em notebooks (até ~1500 px), o ícone do projeto sai para a barra continuar em uma linha */
+@media (min-width: 1181px) and (max-width: 1499px) and (min-height: 640px) {
+    .brand-mark { display: none; }
+}
 @media (min-width: 1600px) and (min-height: 640px) {
     .layout { grid-template-columns: 320px minmax(0, 1fr) 320px; }
 }
 @media (min-width: 1181px) and (min-height: 640px) {
     .metric-value { font-size: 20px; }
-    .footer { padding: 4px 24px 8px; font-size: 11px; }
+    .footer { padding: 6px 24px; font-size: 11px; gap: 8px 28px; }
+    .footer .if-logo img { height: 34px; }   /* símbolo ainda acima dos 30 px mínimos */
+    .footer-text { gap: 0; }
 }
 /* o tamanho do labirinto segue o espaço da coluna central (largura e altura) */
 @supports (width: 1cqh) {
@@ -627,5 +651,10 @@ body.is-loading .panel { pointer-events: none; opacity: .55; }
     .board-card { max-width: none; min-width: 0; }
     .ghost-link { display: none; }
     .controlbar { gap: 14px 24px; }
+    .if-logo img { height: 34px; }
+    .brand-mark { display: none; }   /* no celular fica só a marca IF ao lado do título */
+    .brand p { display: none; }
+    .footer { flex-direction: column; text-align: center; padding: 16px; gap: 12px; }
+    .footer .if-logo img { height: 40px; }
     .segmented { flex-wrap: wrap; }
 }
